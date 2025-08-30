@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGINA DE BASQUETBOL</title>
+    <style>
+        body {
+            background: #f12711;
+            background: -webkit-linear-gradient(to right, #f5af19, #f12711);
+            background: linear-gradient(to right, #f5af19, #f12711);
+        }
+
+        header {
+            background: linear-gradient(rgba(128, 56, 8, 0.658), rgba(0,0,0,0.6)),
+                        url(IMG/NBAimagen.jpg) no-repeat center/cover;
+            color: beige;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        /* Menu superior */
+        nav {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: bisque;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #ffeb3b;
+            color: chocolate;
+        }
+
+        /* Contenido Principal*/
+        main {
+            padding: 20px;
+        }
+
+        h1 {
+            color: rgb(247, 227, 211);
+            text-align: center;
+            font-family: Dollar Bill;
+            font-size: 65px;
+        }
+
+        h2 {
+            color: bisque;
+            margin: 20px 0;
+            font-size: 22px;
+        }
+
+        p {
+            color: rgb(87, 64, 46);
+            font-size: 16px;
+            font-family: Brotherhood;
+        }
+
+        h3 {
+            color: rgb(129, 66, 20);
+            font-family: Dollar Bill;
+            font-size: 25px;
+        }
+
+        img,video {
+            border: 5px #190220;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px;
+        }
+
+    </style>
+</head>
+<body>
+
+  <header>
+    <h1>BASQUETBOL</h1>
+
+    <h2>El BASQUETBOL es un deporte en equipo, que se juega entre equipos de cinco jugadores cada uno. Se juega con un balon y las manos.</h2>
+    <nav>
+        <ul>
+            <li><a href="#jugadores">Jugadores Historicos</a></li>
+            <li><a href="#posiciones">Posiciones de Juego</a></li>
+            <li><a href="#equipos">Equipos Historicos</a></li>
+            <li><a href="#jugadas">Jugadas Epicas</a></li>
+            <li><a href="#historia">Historia del Basquetbol</a></li>
+            <li><a href="#reglas">Reglas del Juego</a></li>
+            <li><a href="#cancha">Cancha de Juego</a></li>
+        </ul>
+    </nav>
+  </header>
+  
+    <main>
+        <!--Seccion Jugadores Historicos-->
+        <section id="jugadores">
+            <h3>JUGADORES HISTORICOS</h3>
+
+    <p>En la NBA han pasado varios jugadores muy buenos pero entre todos hay un grupo que se destaca ya sea porque su juego era superior, llevaron a su equipo a la gloria o simplemente por sus trofeos individuales y en equipo.
+        Los jugadores que mas han destacado y han sido conciderados los mejores son:
+        1-Michael Jordan
+        2-Lebrom James
+        3-Kobe Bryan
+        4-Stephen Curry,
+        Entre otros.
+    </p>
+
+    <p>En especial <span style="color: crimson;">Michael Jordan</span> que es conciderado el mejor jugador de toda la historia de la NBA </p>
+
+    <img src="IMG/MJ.jpg" alt="MJ" width="250">
+    <br>
+        </section>
+
+        <hr/>
+
+        <!--Seccion Posiciones de Juego-->
+        <section id="posiciones">
+            <h3>POSICIONES DEL JUEGO</h3>
+
+    <p>BASE (Point Guard, Playmaker)
+       ESCOLTA (Alero Bajo, Shooting Guard)
+       ALERO (Alero Alto, Small Forward)
+       ALA-PIVOT (Power Forward)
+       PIVOT (Center)</p>
+
+    <img src="IMG/Posiciones.jpg" alt="Posiciones" width="250">
+    <br>
+        </section>
+
+        <hr/>
+
+        <!--Seccion Equipos Historicos-->
+        <section id="equipos">
+            <h3>EQUIPOS DE LA NBA</h3>
+    <ul>
+         <li><b>Los Angeles Lakers</b> el equipo mas grande de la NBA</li>
+         <li><b>Boston Celtics</b> el equipo mas historico de la MBA</li>
+         <li><b>Golden Stake Warrios</b> el equipo con la etapa mas dominante de la NBA</li>
+         <li><b>Chicago Bulls</b> el equipo liderado por Michael Jordan que consiguio el record de 6-0 en las finales</li>
+    </ul>
+
+    <img src="IMG/Equipo.jpg" alt="Equipo" width="250">
+    <br>
+        </section>
+
+        <hr/>
+
+        <!--Seccion Jugadas Epicas-->
+        <section id="jugadas">
+            <h3>🔥🏀JUGADAS QUE TE HARAN DECIR WOW🏀🔥</h3>
+
+    <video width="300" height="300" controls>
+
+        <source src="videos/Curry.mp4" type="video/mp4">
+
+    </video>
+
+    <video width="300" height="300" controls>
+
+        <source src="videos/🏀 las mejores jugadas de la NBA😱.mp4" type="video/mp4">
+
+    </video>
+        </section>
+
+        <hr/>
+
+        <!--Seccion Historia del Basquetbol-->
+        <section id="historia">
+             <h3>UN POCO DE HISTORIA SOBRE EL BASQUETBOL</h3>
+
+    <p>El basquetbol fue inventado por el canadiense James Naismith en 1891 en Springfield, Massachusetts, como una alternativa menos lesiva al fútbol durante los duros inviernos de Nueva Inglaterra. Naismith ideó un juego para jugarse bajo techo, usando cestas de melocotones como canastas y un balón de fútbol, y estableció 13 reglas básicas. El deporte se popularizó rápidamente en Estados Unidos, expandiéndose a universidades y colegios, y se convirtió en deporte olímpico en 1936, consolidándose a nivel mundial con la creación de la NBA en 1949 y su adopción en muchos otros países. </p>
+
+    <img src="IMG/creador.jpg" alt="creador" width="250">
+    <br>
+
+        </section>
+
+        <hr/>
+
+        <!--Seccion Reglas del Juego-->
+        <section id="reglas">
+            <h3>REGLAS DEL JUEGO</h3>
+    <ul>
+         <li><b>1-</b>El balón puede ser lanzado en cualquier dirección, con una o dos manos.</li>
+         <li><b>2-</b>El balón puede ser golpeado en cualquier dirección, con una o las dos manos (nunca con el puño o mano cerrada).</li>
+         <li><b>3-</b>Los jugadores no podrán correr con el balón. Deberán pasarlo incluso desde otro lugar en el que lo cogieron, se concederá una relativa tolerancia al jugador que en plena carrera reciba el balón y deba pararse.</li>
+         <li><b>4-</b>El balón no debe llevarse en ambas manos o entre ellas. Los brazos o el cuerpo no se deben usar para sostenerlo en ningún caso.</li>
+         <li><b>5-</b>Está prohibido cargar con el hombro contra un adversario, así como agarrar, empujar, poner la zancadilla o golpear de manera alguna al oponente. Toda infracción a esta regla por parte de cualquier jugador se considerará una falta y en caso de reincidencia, el infractor será eliminado hasta que se consiga un nuevo cesto. Si la intención al golpear es evidente, el jugador será eliminado por el resto del partido y no podrá ser reemplazado.</li>
+         <li><b>6-</b>Golpear con el puño el balón es falta, al ser violación de las reglas 2 y 4, sancionándose del mismo modo que la regla 5.</li>
+         <li><b>7-</b>Si cualquiera de los equipos hace tres faltas personales consecutivas, se contabilizará una canasta para el equipo contrario (consecutivas significa que durante ese tiempo el oponente no haya cometido ninguna falta).</li>
+         <li><b>8-</b>Se contará canasta cuando el balón sea lanzado, golpeado o palmado desde el suelo hasta la cesta y se quede en ella, los defensores nunca tienen que tocar el balón o dificulten la canasta. Si el balón se queda en el borde de la cesta sin llegar a entrar y el oponente mueve la canasta, se contabilizará como punto.</li>
+         <li><b>9-</b>Cuando el balón salga fuera del campo de juego, volverá al campo. La primera persona que lo toque lo lanzará al campo de juego. En caso de discusión el árbitro (auxiliar) realizará un salto entre dos. El que saca dispone de cinco segundos para hacerlo; si retiene el balón más tiempo, el balón pasará al equipo contrario. Si cualquiera de los equipos persiste en retrasar el juego, el árbitro auxiliar le señalará falta.</li>
+         <li><b>10-</b>El árbitro auxiliar será el juez que anote las faltas personales y avisará al árbitro principal cuando se cometan tres faltas consecutivas. Podrá descalificar a los jugadores según lo establecido en la regla número 5.</li>
+         <li><b>11-</b>El árbitro principal juzgará lo que se refiere al balón y determinará cuando esté en juego o ha salido fuera, a que equipo pertenece, además de llevar el control del tiempo. Decidirá cuándo se ha marcado un tanto y contabilizará las canastas y asimismo realizará las obligaciones habituales de un árbitro.</li>
+         <li><b>12-</b>El partido constará de dos partes de 15 minutos, con 5 minutos de descanso entre las mismas.</li>
+         <li><b>13-</b>El equipo que obtenga el mayor número de cestos en ese espacio de tiempo será declarado ganador. En caso de empate, si los capitanes acuerdan hacerlo, el partido se podrá continuar hasta que se marque una canasta.</li>
+    </ul>
+
+    <img src="IMG/reglas.jpg" alt="reglas" width="400">
+    <br>
+
+        </section>
+
+        <hr/>
+
+        <!--Cancha de Juego-->
+        <section id="cancha">
+            <h3>CANCHA DE JUEGO</h3>
+
+            <p>El campo de juego es un rectángulo de dimensiones 28 m x 15 m medidos desde el borde interior de las líneas que lo delimitan, las cuales no forman parte del terreno de juego. Las dimensiones indicadas son tanto para competiciones internacionales y nacionales como para los campos de nueva construcción.</p>
+
+            <img src="IMG/cancha.jpg" alt="cancha" width="350">
+            <br>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
